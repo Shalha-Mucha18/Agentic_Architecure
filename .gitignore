@@ -1,0 +1,26 @@
+# Bytecode and cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environments
+.env
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Tooling and editor files
+.DS_Store
+.pytest_cache/
+.mypy_cache/
+.coverage
+.idea/
+.vscode/
+
+# Packaging and logs
+*.egg-info/
+dist/
+build/
+*.log
